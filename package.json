@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "astro": "^5.0.0",
-    "boodoo": "^1.4.5",
+    "boodoo": "^1.4.6",
     "haticons": "^1.0.4"
   }
 }
